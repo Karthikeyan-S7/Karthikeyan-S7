@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Karthikeyan%20S&fontSize=54&fontColor=F0F6FC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Cloud%20%26%20AI%20%E2%80%A2%20Multi-Domain%20Systems&descAlignY=62&descSize=18" alt="Karthikeyan S Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Karthikeyan%20S&fontSize=54&fontColor=F0F6FC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Cloud%20%2B%20AI%20%E2%80%A2%20Multi-Domain%20Systems&descAlignY=62&descSize=18" alt="Karthikeyan S Header Banner" />
 </div>
 
 <div align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <div align="center">
-  <a href="www.linkedin.com/in/karthikeyan-s-0a9154329">
+  <a href="https://www.linkedin.com/in/karthikeyan-s-0a9154329">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:karthik71011@gmail.com">
