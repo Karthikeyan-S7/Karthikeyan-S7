@@ -34,9 +34,11 @@ jobs:
       - name: Render GitHub Metrics SVG
         uses: lowlighter/metrics@latest
         with:
-          filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
-          base: header, activity, community, repositories, metadata
+          user: Karthikeyan-S7
+          template: classic
+          filename: github-metrics.svg
+          base: header, activity, community, repositories
           config_timezone: Asia/Kolkata
           config_output: svg
           plugin_isocalendar: yes
