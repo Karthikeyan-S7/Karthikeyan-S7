@@ -1,15 +1,19 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Karthikeyan%20S&fontSize=54&fontColor=F0F6FC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Fintech%20Systems%20%E2%80%A2%20Applied%20AI&descAlignY=62&descSize=18" alt="Karthikeyan S Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=210&section=header&text=Karthikeyan%20S&fontSize=54&fontColor=F0F6FC&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20Cloud%20%26%20AI%20%E2%80%A2%20Multi-Domain%20Systems&descAlignY=62&descSize=18" alt="Karthikeyan S Header Banner" />
 </div>
 
 <div align="center">
   <a href="https://github.com/Karthikeyan-S7">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=Building+Autonomous+Fintech+%26+Audit+Infrastructure;Full-Stack+Engineering+%7C+Python+%7C+TypeScript+%7C+Java;Applied+AI%2C+Preventive+Health+%26+Real-Time+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1200&color=58A6FF&center=true&vCenter=true&width=520&lines=Building+the+Future" alt="Building the Future" />
   </a>
 </div>
 
+<p align="center">
+  <b>Designing and shipping the next wave of autonomous, full-stack systems.</b>
+</p>
+
 <div align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+  <a href="www.linkedin.com/in/karthikeyan-s-0a9154329">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:karthik71011@gmail.com">
@@ -19,14 +23,6 @@
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
   </a>
 </div>
-
----
-
-### Engineering Focus
-
-*   **Fintech & Audit Integrity:** Designing deterministic reconciliation pipelines, cryptographic WORM audit trails, and dual-authorization controls.
-*   **Applied AI & Decision Systems:** Shipping end-to-end predictive health platforms, generative design tools, and real-time analytics dashboards.
-*   **Cloud-Native Full Stack:** Architecting production APIs and reactive interfaces across Python, TypeScript, Java, PostgreSQL, and Azure.
 
 ---
 
@@ -78,7 +74,7 @@
 <div align="center">
   <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </div>
-<br />
+
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" alt="Footer Wave" />
 </div>
