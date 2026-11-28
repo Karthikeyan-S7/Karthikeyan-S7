@@ -78,7 +78,7 @@
 <div align="center">
   <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </div>
-
+<br />
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=100&section=footer" alt="Footer Wave" />
 </div>
