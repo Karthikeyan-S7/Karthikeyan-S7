@@ -16,8 +16,8 @@
   <a href="https://www.linkedin.com/in/karthikeyan-s-0a9154329">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:karthik71011@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=karthik71011@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/karthik71011%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email karthik71011@gmail.com" />
   </a>
   <a href="https://github.com/Karthikeyan-S7?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
